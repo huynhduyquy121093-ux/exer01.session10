@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.padding {
+    background-color: rgb(50, 121, 179);
+    padding: 20px,20px,20px,20px;
+    
+
+}
+.content {
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    background-color: rgb(99, 104, 109);
+    width: 300px;
+    height: 300px;
+    padding: 20px;
+    margin:  30px;
+    
+
+
+}
