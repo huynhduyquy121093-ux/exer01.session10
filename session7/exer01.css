@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ .flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 450px;
+  width: 800px;
+  border: 2px solid black;
+  background-color: rgb(238, 236, 236);
+
+
+
+}
+.flex-item {
+  width: 100px;
+  height: 100px;
+  background-color:rgb(12, 163, 201);
+  color: white;
+  text-align: center;
+  line-height: 100px;
+}
