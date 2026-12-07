@@ -1,0 +1,36 @@
+
+* {
+    margin:  0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.flex-container {
+    margin: 30px;
+    width: 700px;
+    height: 150px;
+    border: 1px solid black;
+  display: flex;
+   justify-content: center;
+    align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.flex-item {
+  width: calc(
+    25% - 20px
+  ); /* diện tích tổng thể là 100% --> 4 ô 1 hàng thì mỗi ô là 25% và phải trừ đi khoảng cách gap ở trên */
+  height: 50px;
+  background-color: green;
+  color: white;
+  text-align: center;
+  line-height: 50px;
+  border-radius: 4px;
+}
+
+.large {
+  width: calc(50% - 20px);
+}
