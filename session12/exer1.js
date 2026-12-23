@@ -9,4 +9,4 @@ if (b > max) {
 if (c > max) {
      max = c;
 }
-alert("số lớn nhất là:" + max);
+alert("số lớn nhất là:" + max);git
