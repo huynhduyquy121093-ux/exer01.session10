@@ -1,0 +1,10 @@
+let a = Number(prompt("nhập vào số a"));
+let b = Number(prompt("nhập vào số b"));
+let tong = a + b;
+let hieu = a - b;
+let tich = a * b;
+let thuong = a/b;
+alert("tổng:" + tong);
+alert("hiệu:" + hieu);
+alert("tích:" + tich);
+alert("thương:" + thuong);
